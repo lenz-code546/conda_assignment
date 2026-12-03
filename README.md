@@ -10,33 +10,24 @@ Conda를 활용하여 독립적인 Python 실행 환경을 구축하는 방법�
 ## 3. 실습 내용
 ### 3.1. 가상환경 생성
 Conda를 이용하여 Python 3.12 기반의 가상환경을 생성하였다. 이후 생성한 가상환경을 활성화하고 가상환경 목록을 확인하였다.
-
-
 ![가상환경 생성](./images/assigment1.jpg)
-![가상환경 활성화](./images/assignment2.jpg)
 ![가상환경 목록 확인](./images/assignment3.jpg)
 
 ### 3.2. 오픈소스 프로젝트 복제
 Git의 clone 명령어를 이용하여 GitHub의 pytorch-image-models 프로젝트를 로컬 환경으로 복제하였다.
-
 ![오픈소스 복제](./images/assignment4.jpg)
 
 ### 3.3. 패키지 설치
 requirements.txt 파일을 이용하여 프로젝트 실행에 필요한 패키지를 설치하였다. 또한 이미지 분류 결과를 처리하기 위해 필요한 pandas 패키지를 추가로 설치하였다.
-
 ![requirements 파일 설치](./images/assignment5.jpg)
-![pandas 설치](./images/assignment6.jpg)
-
 
 ### 3.4. 이미지 데이터 준비
 ImageNet의 분류 항목을 참고하여 골든 리트리버에 해당하는 이미지 5장을 준비하였다. 각 이미지는 구글 검색을 통해 다운 받았다.
-
 ![리트리버 사진](./images/assignment8.jpg)
 
 ### 3.5. 이미지 분류 모델 실행 및 결과
 
 mobilenetv3_large_100 모델을 사용하여 이미지 분류를 수행하였다. 골든 리트리버 이미지 5장을 분류한 결과, 모든 이미지에서 골든 리트리버가 1순위로 예측되어 100%의 분류 정확도를 기록하였다. dog4.jpg와 dog5.jpg는 90% 이상의 높은 예측 확률을 보였지만, dog1.jpg, dog2.jpg, dog3.jpg는 약 50%의 상대적으로 낮은 예측 확률을 보였다. 또한 래브라도 리트리버와 차우차우 등 다른 견종도 분류 후보에 포함되었다. 이를 통해 동일한 객체를 분류하더라도 이미지에 따라 모델의 예측 확률이 달라진다는 것을 확인하였다.
-
 ![실행 결과1](./images/result1.jpg)
 ![실행 결과2](./images/result2.jpg)
 ![실행 결과3](./images/result3.jpg)
